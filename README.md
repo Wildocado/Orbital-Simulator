@@ -43,3 +43,42 @@ Orbital-Simulator/
    ```bash
    git clone https://github.com/Wildocado/Orbital-Simulator.git
    cd Orbital-Simulator
+   ```
+2. **Create a virtual environment (recommended):**
+   ```bash
+   python -m venv venv
+   venv\Scripts\activate      # On Windows
+   # source venv/bin/activate # On Linux/macOS
+   ```
+3. **Install dependencies:**
+   ```bash
+   pip install numpy scipy matplotlib
+   ```
+4. **Run the application:**
+   ```bash
+   python main.py
+   ```
+
+---
+
+## Physical Model
+
+The simulation models spacecraft motion under the **Restricted Two-Body Problem** assumption:
+
+$$\ddot{\mathbf{r}} = -\frac{\mu}{\|\mathbf{r}\|^3}\mathbf{r}$$
+
+where $\mathbf{r}$ is the position vector relative to the central body and $\mu = GM$ is the standard gravitational parameter. Impulsive maneuvers are modeled as instantaneous changes in the velocity vector ($\mathbf{v}^+ = \mathbf{v}^- + \Delta\mathbf{v}$) at the point of application, recomputing the resulting conic section (circular, elliptical, parabolic, or hyperbolic) and orbital elements.
+
+---
+
+## Known Limitations & Future Improvements
+- **UI Scaling:** Interface layout is optimized for standard 1080p+ desktop displays; smaller screens may require manual window resizing.
+- **Planned Enhancements:**
+  - Hohmann and bi-elliptic transfer calculators
+  - Multi-body perturbations ($J_2$ oblateness)
+  - Ground-track 2D projection view
+
+---
+
+## Author
+Developed by **Simone Franchi** ([@Wildocado](https://github.com/Wildocado)) — Aerospace Engineering Student.
