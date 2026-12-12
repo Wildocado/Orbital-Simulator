@@ -28,3 +28,18 @@ Orbital-Simulator/
 ├── constants.py       # Gravitational parameters (μ), planetary radii, and unit conversions
 ├── orbit_icon.ico     # Custom application icon for the standalone build
 └── README.md          # Project documentation
+
+---
+
+## Getting Started
+
+### Option 1: Standalone Executable (Windows — No Python Required)
+1. Go to the [**Releases**](../../releases) section on the right sidebar of this repository.
+2. Download the latest `OrbitalSimulator.exe`.
+3. Double-click to launch the simulator immediately.
+
+### Option 2: Run from Source
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Wildocado/Orbital-Simulator.git
+   cd Orbital-Simulator
