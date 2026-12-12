@@ -28,7 +28,7 @@ Orbital-Simulator/
 ├── constants.py       # Gravitational parameters (μ), planetary radii, and unit conversions
 ├── orbit_icon.ico     # Custom application icon for the standalone build
 └── README.md          # Project documentation
-
+```
 ---
 
 ## Getting Started
